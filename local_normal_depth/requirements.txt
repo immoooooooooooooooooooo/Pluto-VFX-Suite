@@ -1,0 +1,13 @@
+# Install PyTorch with CUDA 12.x first, e.g. for Blackwell / RTX 50xx (cu128):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+
+diffusers>=0.30.0
+transformers>=4.44.0
+accelerate>=0.33.0
+huggingface-hub>=0.24.0
+opencv-python>=4.9.0
+numpy>=1.26.0
+pillow>=10.0.0
+einops>=0.8.0
+scipy>=1.11.0
+imageio>=2.34.0

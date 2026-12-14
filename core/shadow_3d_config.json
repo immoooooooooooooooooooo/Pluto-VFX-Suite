@@ -1,0 +1,14 @@
+{
+  "horizonYRatio": 0.50,
+  "fovYDeg": 42,
+  "cameraHeightMeters": 1.25,
+  "lightAzimuthDeg": 28,
+  "lightElevationDeg": 52,
+  "shadowSoftness": 2.6,
+  "shadowStrength": 0.58,
+  "contactStrength": 0.85,
+  "distanceFade": 0.42,
+  "workHeight": 960,
+  "fps": 25,
+  "excludeDirs": ["temp", "TEMP"]
+}

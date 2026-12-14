@@ -1,0 +1,36 @@
+# Compiled binaries & crash dumps
+*.exe
+*.pdb
+*.dmp
+*.rpt
+_shot_runner*
+
+# Local GPU Python virtual environment, cloned model repos & weights
+local_normal_depth/.venv/
+local_normal_depth/repos/
+local_normal_depth/Lib/
+local_normal_depth/Scripts/
+local_normal_depth/share/
+local_normal_depth/pyvenv.cfg
+local_normal_depth/.lock
+local_normal_depth/CACHEDIR.TAG
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+
+# Heavy media / render outputs
+*.mov
+*.mp4
+_local_passes_10bit/
+*_rekey_4k/
+_01_上传RunningHub_黑底MP4/
+_03_RunningHub下载_MOV/
+_05_Nuke_3D阴影通道_16bitPNG/
+_06_Nuke_ContactAO_通道/
+
+# Python & OS caches
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

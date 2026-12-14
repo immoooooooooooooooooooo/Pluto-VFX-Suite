@@ -1,0 +1,10 @@
+{
+  "apiKey": "YOUR_RUNNINGHUB_API_KEY",
+  "workflowId": "YOUR_WORKFLOW_ID",
+  "videoNodeId": "2",
+  "fps": 25,
+  "targetWidth": 1080,
+  "targetHeight": 1920,
+  "autoMatchSourceResolution": true,
+  "excludeDirs": ["temp", "TEMP"]
+}
